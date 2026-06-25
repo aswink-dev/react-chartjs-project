@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f1f5f9;
+  font-family: "Poppins", sans-serif;
+}
+
+.dashboard {
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 1.5rem;
+  height: 400px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.chart-title {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.line-card {
+  border-top: 5px solid #3b82f6;
+}
+
+.bar-card {
+  border-top: 5px solid #10b981;
+}
+
+.doughnut-card {
+  border-top: 5px solid #f59e0b;
+}
+
+.pie-card {
+  border-top: 5px solid #ef4444;
+}
+
+.radar-card {
+  border-top: 5px solid #8b5cf6;
+  grid-column: span 2;
+  height: 500px;
+}
+
+canvas {
+  width: 100% !important;
+  height: calc(100% - 50px) !important;
+}
+
+@media (max-width: 900px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .radar-card {
+    grid-column: span 1;
+  }
+}
